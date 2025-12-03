@@ -1,0 +1,14 @@
+Part 3: COMPAS Bias Audit Report
+
+Overview
+Using IBM’s AI Fairness 360 toolkit, I analyzed the ProPublica COMPAS dataset (`compas-scores.csv`) to evaluate racial disparities in the proprietary risk-scoring system. The audit focused on defendants labeled African-American (unprivileged group) and Caucasian (privileged group). The Python workflow (`bias_audit.py`) reproduces the standard COMPAS cleaning rules, converts the data into an AIF360 `BinaryLabelDataset`, and compares the original two-year recidivism outcomes with the binary risk prediction derived from COMPAS decile scores (threshold ≥ 5). The script writes a JSON summary of fairness metrics and generates a bar chart (`fpr_disparity.png`) that highlights false-positive-rate gaps.
+
+Findings
+The ClassificationMetric results show consistent disadvantage for African-American defendants. Statistical parity difference is negative, meaning African-American defendants receive “high risk” labels more often than their Caucasian peers. The disparate impact ratio falls below the 0.8 threshold commonly used in compliance reviews, reinforcing the imbalance. Equal opportunity and average odds differences are also negative, indicating that the model is less accurate for the unprivileged group. Most critically, the false positive rate difference is strongly positive: African-American defendants who did not reoffend were far more likely to be flagged high risk, which aligns with the disparity highlighted in `fpr_disparity.png`. False negative rates trend in the opposite direction, meaning Caucasian defendants are more likely to be misclassified as low risk even when they later recidivate. Together, these metrics illustrate both allocative harms (harsher pretrial conditions) and representational harms (reinforcing stereotypes of dangerousness).
+
+Remediation Steps
+1. Data rebalancing and reweighting: Apply techniques such as reweighing (available in AIF360) or propensity-score matching to mitigate historical arrest bias while preserving legitimate predictors.
+2. Model constraint tuning: Optimize scoring thresholds per protected group or introduce fairness-aware loss functions (e.g., reject-option classification, adversarial debiasing) so that false positive and false negative rates converge.
+3. Human-in-the-loop review: Require judicial officers to examine flagged cases with transparent feature explanations, and mandate overrides when automated risk scores contradict contextual evidence.
+4. Continuous monitoring: Recompute the provided fairness dashboard on every model refresh, publish quarterly disparity metrics, and trigger remediation protocols when gaps exceed agreed tolerances.
+

@@ -1,0 +1,33 @@
+Part 2: Case Study Analysis
+
+Case 1: Biased Hiring Tool
+
+Scenario: Amazon’s AI recruiting tool penalized female candidates.
+
+Tasks:
+
+1) Identify the source of bias (e.g., training data, model design).
+Answer: The main source of bias is the training data, which reflected a historically male-dominated tech workforce; the model learned to associate male-related terms and career patterns with “better” candidates and penalized female indicators (e.g., women’s colleges, women’s organizations). Additional bias stems from model design choices that did not correct for these imbalances or explicitly constrain the model to treat gender-related features as irrelevant.
+
+2) Propose three fixes to make the tool fairer.
+Answer:
+- Remove or neutralize gender proxies in the data (e.g., names, pronouns, women-specific organizations) and use de-biasing techniques to reduce correlations between gender and scores.
+- Rebalance and curate the training dataset to include diverse, high-performing candidates across genders and other protected attributes, with human review of labels and features.
+- Introduce fairness-aware model training and post-processing (e.g., constraints on disparate impact, regular audits of model outputs by demographic group, and human-in-the-loop review for borderline cases).
+
+3) Suggest metrics to evaluate fairness post-correction.
+Answer: Use group fairness metrics such as selection rate parity (e.g., ratio of interview or hire recommendations across genders), equal opportunity (similar true positive rates across genders), and disparate impact ratio (e.g., each group’s selection rate at least 80% of the highest group’s rate). Complement these with error-rate comparisons (false positives/negatives by gender) and periodic bias audits over time.
+
+Case 2: Facial Recognition in Policing
+
+Scenario: A facial recognition system misidentifies minorities at higher rates.
+
+Tasks:
+
+1) Discuss ethical risks (e.g., wrongful arrests, privacy violations).
+Answer: Ethical risks include wrongful stops, detentions, and arrests of minorities due to higher misidentification rates, which can reinforce systemic discrimination and erode trust in law enforcement. There are also serious privacy risks from mass surveillance, chilling effects on free expression and association, and the potential for misuse (e.g., tracking protesters or political opponents). Unequal error rates can violate principles of justice and non-discrimination, especially if affected communities lack effective avenues for complaint or redress.
+
+2) Recommend policies for responsible deployment.
+Answer: Policies should include strict accuracy and bias thresholds by demographic group, with independent testing and public reporting before and during deployment. Use should be limited to clearly defined, high-necessity cases (e.g., serious crimes) with judicial or supervisory authorization, never for blanket real-time surveillance of the public. Implement human-in-the-loop review (matches are leads, not evidence), clear appeal and redress mechanisms, community oversight, data minimization and retention limits, and the option to suspend or ban use if fairness or accountability standards are not met.
+
+

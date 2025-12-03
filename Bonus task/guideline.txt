@@ -1,0 +1,27 @@
+Bonus Task: Ethical AI in Healthcare Guideline
+
+Purpose
+Provide actionable standards for developing, deploying, and monitoring AI systems in clinical settings, emphasizing patient consent, bias mitigation, and transparency.
+
+1. Patient Consent Protocols
+- Informed consent first: Clearly explain AI involvement, data types used, intended benefits, and limitations before data collection or AI-guided care.
+- Tiered opt-in: Offer granular choices (diagnostic support, research use, data sharing) with default opt-out for non-essential processing.
+- Ongoing consent: Reconfirm permission when AI functionality changes (e.g., new data sources, expanded decision scope) and document all consent updates in the EHR.
+- Emergency override policy: Define narrow exceptions (e.g., life-threatening emergencies) with post-incident review and mandatory notification to patients/families.
+
+2. Bias Mitigation Strategies
+- Data governance: Audit training datasets for demographic coverage, label quality, and structural biases; record findings in a data sheet.
+- Fairness testing: Run pre-deployment and periodic disparity analyses (e.g., false positive/negative rates, calibration) across protected classes; publish results internally.
+- Algorithmic safeguards: Employ fairness-aware training (reweighing, adversarial debiasing) and post-processing corrections; retrain when performance gaps exceed thresholds.
+- Human oversight: Ensure clinicians can override AI outputs, capture override rationales, and loop them into model updates to address recurring biases.
+
+3. Transparency Requirements
+- Documentation: Maintain model cards detailing purpose, data sources, validation cohorts, known limitations, and monitoring plans; make summaries accessible to clinicians and patients.
+- Explainability: Provide interpretable rationales (e.g., feature attributions or counterfactuals) at the point of care so practitioners can understand AI recommendations.
+- Accountability trail: Log inputs, outputs, responsible personnel, and overrides for each AI-assisted decision; use logs for audits and incident investigations.
+- Governance reporting: Establish an AI ethics committee to review deployments, publish annual transparency reports, and communicate remediation actions for any identified harms.
+
+Implementation & Review
+Assign ownership to a cross-functional AI governance board, schedule quarterly audits, and require compliance sign-off before model updates go live. Update this guideline annually or after significant regulatory changes.
+
+

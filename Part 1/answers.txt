@@ -1,0 +1,26 @@
+Part 1: Theoretical Understanding
+
+1. Short Answer Questions
+
+Q1: Define algorithmic bias and provide two examples of how it manifests in AI systems.
+A1: Algorithmic bias is systematic and unfair discrimination produced by an AI system due to biased data, design choices, or deployment context. Examples: (1) A hiring algorithm that favors male candidates because it was trained on historical resumes from a male-dominated workforce. (2) A facial recognition system that misidentifies people with darker skin tones more often because its training data underrepresents those groups.
+
+Q2: Explain the difference between transparency and explainability in AI. Why are both important?
+A2: Transparency is how open the system is about aspects like data sources, model type, and training process, while explainability is how well a specific model decision can be understood and interpreted by humans. Both are important because transparency builds trust and accountability at a system level, while explainability lets users and regulators understand, contest, and improve individual AI decisions.
+
+Q3: How does GDPR (General Data Protection Regulation) impact AI development in the EU?
+A3: GDPR restricts how personal data can be collected, processed, and stored by AI systems, requiring lawful basis, data minimization, and strong security. It also grants individuals rights such as access, rectification, deletion, and, in some cases, a right to human review of automated decisions, so AI must be designed to be privacy-preserving and accountable.
+
+2. Ethical Principles Matching
+
+A) Justice
+B) Non-maleficence
+C) Autonomy
+D) Sustainability
+
+Ensuring AI does not harm individuals or society. → B) Non-maleficence
+Respecting users’ right to control their data and decisions. → C) Autonomy
+Designing AI to be environmentally friendly. → D) Sustainability
+Fair distribution of AI benefits and risks. → A) Justice
+
+

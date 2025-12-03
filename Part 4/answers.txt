@@ -1,0 +1,7 @@
+Part 4: Ethical Reflection
+
+Prompt: Reflect on a personal project (past or future). How will you ensure it adheres to ethical AI principles?
+
+Answer: For a future mental-health chatbot I plan to build, I will embed ethical AI principles from ideation through deployment. During design, I will define explicit guardrails about scope (self-care tips, not diagnosis) and consult clinicians to validate prompts and scenario coverage. For data, I will source only consented, anonymized conversational samples and document provenance and limitations in a model card. I will implement fairness checks (e.g., sentiment accuracy across demographic groups) and introduce a human-in-the-loop escalation path that routes high-risk statements to trained professionals. Transparency will come from clear user onboarding, interpretable intent classification, and audit logs so that decisions can be traced. To minimize harm, the chatbot will surface resources for crisis support, enforce strict privacy controls (encryption, retention limits), and undergo red-team testing before release. After launch, I will monitor bias and safety metrics, publish updates on issues discovered and fixed, and keep a shutdown plan if harm metrics exceed predefined thresholds.
+
+
